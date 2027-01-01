@@ -17,7 +17,9 @@
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <link rel="preload" href="./anybody-latin-standard-normal-DRWA8oM5.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./hanken-grotesk-latin-wght-normal-BBq6WAQ2.woff2" as="font" type="font/woff2" crossorigin>
-<script>document.documentElement.className = 'js intro'</script>
+<link rel="preload" href="./rope.json" as="fetch" crossorigin>
+<link rel="preload" href="./rope.bin" as="fetch" crossorigin>
+<script>document.documentElement.className = 'js'</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"HowTo","name":"How to tie an overhand knot","description":"Stops a rope slipping through a hole, or a thread pulling through cloth.","step":[{"@type":"HowToStep","text":"Make a loop"},{"@type":"HowToStep","text":"Bring the end round behind"},{"@type":"HowToStep","text":"Pass it up through the loop"},{"@type":"HowToStep","text":"Pull"}]},
@@ -26,15 +28,15 @@
 {"@type":"HowTo","name":"How to tie a clove hitch","description":"Ties a line to a post in seconds and adjusts without untying.","step":[{"@type":"HowToStep","text":"Wrap once round the post"},{"@type":"HowToStep","text":"Cross over the rope and wrap again"},{"@type":"HowToStep","text":"Tuck the end under the cross"},{"@type":"HowToStep","text":"Pull"}]}
 ]}
 </script>
-  <script type="module" crossorigin src="./index-xWEj38c_.js"></script>
-  <link rel="stylesheet" crossorigin href="./index-BGdERKso.css">
+  <script type="module" crossorigin src="./index-B1EzrDAX.js"></script>
+  <link rel="stylesheet" crossorigin href="./index-DDYxlrHm.css">
 </head>
 <body>
 <a class="skip" href="#overhand">Skip to the knots</a>
 
 <header class="top">
   <a class="mark" href="#top">Knot</a>
-  <button class="sound" type="button" aria-pressed="false" hidden>Sound <span data-state>off</span></button>
+  <button class="sound" type="button" aria-pressed="false" hidden><b>Sound <span data-state aria-hidden="true">off</span></b></button>
 </header>
 
 <nav class="knots" aria-label="Knots">
@@ -143,16 +145,17 @@
 
   <section id="knot-or-not" class="scene game-scene" data-scene="game" aria-label="Knot or not? A game" tabindex="-1">
     <div class="track"><div class="stage">
-      <div id="game"></div>
-      <noscript><h2>Knot or not?</h2><p>This game needs JavaScript. The four knots above do not.</p></noscript>
+      <div id="game"><h2>Knot or not?</h2><p class="js-only">The rope for this game is on its way.</p><noscript><p>This game needs JavaScript. The four knots above do not.</p></noscript></div>
     </div></div>
   </section>
 
   <section id="finale" class="scene bow" data-scene="bow" aria-labelledby="h-finale" tabindex="-1">
     <div class="track"><div class="stage">
+      <div class="end">
       <h2 id="h-finale" class="finale"><span>Now </span><span>find some </span><span>string.</span></h2>
       <p class="small">Shoelace, dressing gown cord, phone cable. Anything will do.</p>
       <p class="again"><a class="go" href="#overhand">Tie them again</a></p>
+      </div>
     </div></div>
   </section>
 </main>
